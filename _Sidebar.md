@@ -3,8 +3,6 @@
 * [Home](https://github.com/Drawethree/PRO-DeathChest/wiki)
 * [Setup](https://github.com/Drawethree/PRO-DeathChest/wiki/Setup)
 * [Commands & Permissions](https://github.com/Drawethree/PRO-DeathChest/wiki/Commands-&-Permissions)
-* [Placeholders](https://github.com/Drawethree/PRO-DeathChest/wiki/Placeholders)
-* [Downloadable Content](https://github.com/Drawethree/PRO-DeathChest/wiki/Downloadable-Content)
 ### Default Files
 * [_config.yml_](https://github.com/Drawethree/PRO-DeathChest/wiki/config.yml)
 * [_messages.yml_](https://github.com/Drawethree/PRO-DeathChest/wiki/messages.yml)
