@@ -1,6 +1,7 @@
 ![DeathChest Logo](https://i.imgur.com/ui8CAqj.png)
 ### General
 * [Home](https://github.com/Drawethree/PRO-DeathChest/wiki)
+* [Features](https://github.com/Drawethree/PRO-DeathChest/wiki/Features)
 * [Setup](https://github.com/Drawethree/PRO-DeathChest/wiki/Setup)
 * [Commands & Permissions](https://github.com/Drawethree/PRO-DeathChest/wiki/Commands-&-Permissions)
 ### Default Files
