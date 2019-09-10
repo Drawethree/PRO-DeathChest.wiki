@@ -15,6 +15,7 @@
 * * Vault
 * * _Want more compatible plugins ? Let me know that!_
 * **Option to allow killer loot !**
+* **Option to save player experience !**
 * **DeathChest fireworks !**
 * **Translate and configure everything**
 * **GUI DeathChest List**
