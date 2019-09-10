@@ -5,6 +5,11 @@ PRO DeathChest is supported on Minecraft server versions **1.8.8**, **1.8.9**, *
 ***
 ## Q: I have issue! Where can I report it ?
 I do apologize for any issue you encounter. Fortunately, I am here to help you as quickly as I can. Please report the issues [**here**](https://github.com/Drawethree/PRO-DeathChest/issues), or contact me on [**My Discord**](https://discord.gg/KHbMV2Y) server.
+
 ***
 ## Q: There are some holograms that are not removed. How can I remove them ?
 Sometimes some holograms do not remove even if DeathChest is looted. This issue often occurs when your server was shut down inappropriately. I recommend using vanilla command `/minecraft:kill @e[type=armor_stand,r=3]` to remove holograms close to you.
+
+***
+## Q: Are chests protected against lava? Does chests spawn in lava?
+Yes, chests can be protected against lava. There are config options `lava_spawning` and `lava_protection`. Option `lava_protection` builds a glass cage around the chest and `lava_spawning` simply allows spawning chests in lava.
