@@ -5,12 +5,6 @@ config_version: 1
 debug_messages: false
 #Expire groups and permissions for each group. Please sort groups from highest permission to lowest. Last group should be default.
 expire_groups:
-  admin:
-    permission: deathchestpro.expire.admin
-    time: -1
-  vip:
-    permission: deathchestpro.expire.vip
-    time: 180
   default:
     permission: deathchestpro.expire.default
     time: 60
@@ -38,6 +32,8 @@ spawn_chest_on_highest_block: false
 start_timer_at_death: false
 #Should also player experience be stored? They will be restored once player loots his chest.
 store_experience: false
+#How many chests can players have maximally at one time ?
+max_player_chests: 3
 #Deatchest firework settings
 deathchest_fireworks:
   #Should fireworks spawn?
