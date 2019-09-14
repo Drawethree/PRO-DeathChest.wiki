@@ -9,7 +9,8 @@
 ***
 
 # Permissions
-* **deathchestpro.** - Permission for everything in this plugin
+* **deathchestpro.*** - Permission for everything in this plugin
+* **deathchestpro.player** - Player permissions. Include fastloot,list,chest,lock and default expire permissions.
 * **deathchestpro.fastloot** - Permission that allow players to fast-loot their DeathChests via SHIFT + Click on chest
 * **deathchestpro.list** - Permission that allow players to open up GUI with their active DeathChests
 * **deathchestpro.list.others** - Permission that allow player to see others GUI with their active DeathChests
@@ -19,4 +20,3 @@
 * **deathchestpro.see** - Permission that allow player to open and empty every DeathChest
 * **deathchestpro.reload** - Permission that allows to reload the plugin
 * **deathchestpro.expire.default** - Permission for default expire group.
-* **deathchestpro.clearhologram** - Permission to run command /dc clearhologram
