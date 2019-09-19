@@ -8,7 +8,7 @@ I do apologize for any issue you encounter. Fortunately, I am here to help you a
 
 ***
 ## Q: DeathChests are not spawning even if I set up permissions right. What is wrong?
-Most likely you put your `expire_groups` in _config.yml_ in wrong order. Please make sure the first one group is with **highest** permission e.g. **admin**, and the last one is default. Also from version **3.3.3** there is permission **deathchestpro.player** which gives players default permissions to manage chests.
+Most likely you put your `expire_groups` in _config.yml_ in wrong order. Please make sure the first one group is with **highest** permission e.g. **admin**, and the last one is default. Also from version **3.3.3** there is permission **deathchestpro.player** which gives players default permissions to manage chests. If the issues still persist, please enable `debug_messages` in _config.yml_ and see what happens when player dies.
 
 ***
 ## Q: There are some holograms that are not removed. How can I remove them ?
