@@ -5,6 +5,7 @@
 * **/dc list [player]** - Shows a GUI with player's active DeathChests or player's own DeathChests
 * **/dc reload** - Reloads all configs
 * **/dc clearhologram** - Removes any inactive hologram at your location
+* **/dc version** - Shows current version of plugin
 
 ***
 
