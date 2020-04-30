@@ -8,6 +8,7 @@ expire_groups:
   default:
     permission: deathchestpro.expire.default
     teleport_cost: 0
+    unlock_after: -1
     time: 60
 #Can chest be broken?
 allow_break_chests: false
@@ -25,16 +26,18 @@ void_spawning_chest: true
 auto_equip_armor: true
 #Should players click on message to teleport to their chest?
 clickable_message: true
-#Should chests be unlocked after certain time in seconds?
-unlock_chest_after: -1
 #Should the chest be spawned on highest possible block, or where player died?
 spawn_chest_on_highest_block: false
+#Should the chest be spawned when player killed player ?
+spawn_chest_on_pvp_kill: true
 #Should the chest countdown start right after player died or after he respawns?
 start_timer_at_death: false
 #Should also player experience be stored? They will be restored once player loots his chest.
 store_experience: false
 #How many chests can players have maximally at one time ?
 max_player_chests: 3
+#Teleport cooldown
+teleport_cooldown: 10
 #Deatchest firework settings
 deathchest_fireworks:
   #Should fireworks spawn?
