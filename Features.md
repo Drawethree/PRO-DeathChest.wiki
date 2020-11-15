@@ -1,5 +1,5 @@
 ![Features](https://i.imgur.com/YwZn3ON.png)
-* **Multi-Version** compatibility **[1.8-1.14.X]**
+* **Multi-Version** compatibility **[1.8-1.16.X]**
 * **Easy and effortless setup**
 * **Automatic saving and loading** active **DeathChests** after server's reload / restart !
 * **Fastlooting!**
@@ -11,7 +11,7 @@
 * * Residence
 * * GriefPrevention
 * * WorldGuard
-* * PlaceholderAPI
+* * PlaceholderAPI (%deathchestpro_location%, %deathchestpro_expire%)
 * * Vault
 * * _Want more compatible plugins ? Let me know that!_
 * **Option to allow killer loot !**
