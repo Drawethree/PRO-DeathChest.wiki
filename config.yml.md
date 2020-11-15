@@ -18,8 +18,10 @@ allow_killer_looting: false
 drop_items_after_expire: false
 #Should chest be spawned if player died in lava?
 lava_spawning: true
-#Should glass cage be spawned around chest if played died in lava?
+#Should chest be spawned above lava if player has died in lava ?
 lava_protection: true
+#Should glass cage be spawned around chest if played died in lava?
+old_lava_protection: false
 #Should chest be spawned if player died in void (or void damage)?
 void_spawning_chest: true
 #Should it auto equip armor to player during fastlooting?
@@ -34,6 +36,8 @@ spawn_chest_on_pvp_kill: true
 start_timer_at_death: false
 #Should also player experience be stored? They will be restored once player loots his chest.
 store_experience: false
+#Percentage amount of player's experience stored. Modify only if 'store_experience' is true.
+store_experience_percent: 100.0
 #How many chests can players have maximally at one time ?
 max_player_chests: 3
 #Teleport cooldown
@@ -69,4 +73,7 @@ hologram:
     - "%timeleft% left"
 #Name of chest's inventory
 deathchest_inv_title: "&7%player%'s DeathChest"
+#PlaceholderAPI placeholders formatting
+placeholders_format:
+  location: "%x%, %y%, %z%, %world%"
 ```
