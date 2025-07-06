@@ -1,10 +1,10 @@
 ***
 ## Q: What server versions are supported ?
-PRO DeathChest is supported on Minecraft server versions **1.8.8**, **1.8.9**, **1.9.x**, **1.10.x**, **1.11.x**, **1.12.x**, **1.13.x**, **1.14.x**, **1.15.x** and **1.16.x** . On other version plugin was not tested so its not supported.
+PRO DeathChest is supported on Minecraft server versions **1.8** - **1.21.7**
 
 ***
 ## Q: I have issue! Where can I report it ?
-I do apologize for any issue you encounter. Fortunately, I am here to help you as quickly as I can. Please report the issues [**here**](https://github.com/Drawethree/PRO-DeathChest/issues), or contact me on [**My Discord**](https://discord.gg/N5jyxg35PD) server.
+I do apologize for any issue you encounter. Fortunately, I am here to help you as quickly as I can. Please report the issues [**here**](https://github.com/Drawethree/PRO-DeathChest/issues), or contact me on [**My Discord**](https://discord.gg/ZeSkmEC6mG) server.
 
 ***
 ## Q: DeathChests are not spawning even if I set up permissions right. What is wrong?
